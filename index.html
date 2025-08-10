@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>UTP+ portal</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-color: #f4f4f4;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+    }
+
+    .login-box {
+      background-color: white;
+      padding: 40px;
+      border-radius: 8px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+      width: 100%;
+      max-width: 400px;
+    }
+
+    .logo {
+      font-size: 22px;
+      font-weight: bold;
+      margin-bottom: 20px;
+      color: #000;
+    }
+
+    .logo .utp {
+      color: #000;
+      font-weight: bold;
+    }
+
+    .logo .plus {
+      color: red;
+      font-weight: bold;
+      margin: 0 4px;
+    }
+
+    .logo .portal {
+      color: #000;
+      font-weight: normal;
+    }
+
+    h2 {
+      margin: 0 0 10px;
+      color: #333;
+    }
+
+    p {
+      margin: 0 0 20px;
+      color: #555;
+    }
+
+    label {
+      font-weight: bold;
+      display: block;
+      margin-bottom: 5px;
+      color: #003366;
+    }
+
+    input[type="text"],
+    input[type="password"] {
+      width: 100%;
+      padding: 10px;
+      margin-bottom: 10px;
+      border: 1px solid #ccc;
+      border-radius: 4px;
+    }
+
+    .example {
+      font-size: 0.85em;
+      color: #666;
+      margin-bottom: 15px;
+    }
+
+    .error {
+      color: red;
+      font-size: 0.9em;
+      margin-bottom: 10px;
+      display: none;
+    }
+
+    .reset-link {
+      font-size: 0.85em;
+      color: #005599;
+      text-decoration: none;
+      display: inline-block;
+      margin-bottom: 20px;
+    }
+
+    button {
+      width: 100%;
+      padding: 10px;
+      background-color: #007acc;
+      color: white;
+      border: none;
+      border-radius: 4px;
+      font-weight: bold;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background-color: #005fa3;
+    }
+  </style>
+</head>
+<body>
+  <div class="login-box">
+    <div class="logo">
+      <span class="utp">UTP</span><span class="plus">+</span><span class="portal">portal</span>
+    </div>
+    <h2>¡Hola!</h2>
+    <p>Ingresa tus datos para iniciar sesión.</p>
+
+    <label for="usuario">Usuario: código de alumno UTP</label>
+    <input type="text" id="usuario" placeholder="Ingresa tu código UTP">
+    <div class="example">Ejemplo de usuario: U1533148 (no digitar el dígito azul)</div>
+
+    <label for="contraseña">Contraseña</label>
+    <input type="password" id="contraseña" placeholder="Ingresa tu contraseña">
+
+    <div class="error" id="error-msg">Código o contraseña incorrectos.</div>
+
+    <a href="#" class="reset-link">Restablecer contraseña</a>
+
+    <button onclick="iniciarSesion()">Iniciar sesión</button>
+  </div>
+
+  <script>
+    function iniciarSesion() {
+      const usuario = document.getElementById("usuario").value.trim();
+      const contraseña = document.getElementById("contraseña").value.trim();
+      const errorMsg = document.getElementById("error-msg");
+
+      if (usuario === "U232116578" && contraseña === "Mordekaiser277") {
+        window.location.href = "panel.html"; // Redirige al panel principal
+      } else {
+        errorMsg.style.display = "block";
+      }
+    }
+  </script>
+</body>
+</html>

@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Panel Académico</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-color: #f4f4f4;
+      display: flex;
+    }
+
+    /* Sidebar */
+    .sidebar {
+      width: 220px;
+      background-color: #003366;
+      color: white;
+      height: 100vh;
+      padding: 20px;
+      position: fixed;
+    }
+
+    .sidebar h2 {
+      margin-top: 0;
+      font-size: 1.2em;
+    }
+
+    .sidebar a {
+      color: white;
+      text-decoration: none;
+      display: block;
+      margin: 15px 0;
+      font-weight: bold;
+    }
+
+    .sidebar a:hover {
+      text-decoration: underline;
+    }
+
+    /* Main content */
+    .main {
+      margin-left: 240px;
+      padding: 30px;
+      flex-grow: 1;
+    }
+
+    .section {
+      background-color: white;
+      padding: 20px;
+      border-radius: 8px;
+      box-shadow: 0 0 5px rgba(0,0,0,0.1);
+      margin-bottom: 30px;
+    }
+
+    h1 {
+      color: #003366;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 15px;
+    }
+
+    th, td {
+      border: 1px solid #ccc;
+      padding: 10px;
+      text-align: center;
+    }
+
+    th {
+      background-color: #005599;
+      color: white;
+    }
+
+    .editable {
+      background-color: #fffbe6;
+    }
+  </style>
+</head>
+<body>
+  <div class="sidebar">
+    <h2>UTP+ portal</h2>
+    <a href="#">Inicio</a>
+    <a href="#">Notas</a>
+  </div>
+
+  <div class="main">
+    <div class="section">
+      <h1>Bienvenido, La</h1>
+      <p>Este es tu panel académico personalizado. Aquí puedes consultar y editar tus notas.</p>
+    </div>
+
+    <div class="section">
+      <h1>Notas</h1>
+      <p>Modifica tus calificaciones directamente en esta tabla:</p>
+      <table contenteditable="true" class="editable">
+        <tr>
+          <th>Curso</th>
+          <th>Estado</th>
+          <th>Promedio</th>
+          <th>Docente</th>
+          <th>Modalidad</th>
+          <th>Horas</th>
+          <th>Créditos</th>
+        </tr>
+        <tr>
+          <td>Herramientas informáticas</td>
+          <td>Desaprobado</td>
+          <td>7</td>
+          <td>Paredes Valdivia</td>
+          <td>Virtual 24/7</td>
+          <td>2.0</td>
+          <td>2.00</td>
+        </tr>
+        <tr>
+          <td>Principios de algoritmos</td>
+          <td>Desaprobado</td>
+          <td>NS</td>
+          <td>Hernandez Ortega</td>
+          <td>Presencial</td>
+          <td>2.0</td>
+          <td>2.00</td>
+        </tr>
+        <tr>
+          <td>Problemas y desafíos</td>
+          <td>Desaprobado</td>
+          <td>NS</td>
+          <td>—</td>
+          <td>Presencial</td>
+          <td>2.0</td>
+          <td>2.00</td>
+        </tr>
+      </table>
+    </div>
+  </div>
+</body>
+</html>
